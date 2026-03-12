@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hellenic | Greek Food Coral Springs</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#fafafa;
+}
+
+header{
+background:#1c6ed5;
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+button{
+background:#1c6ed5;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.cart{
+position:fixed;
+right:20px;
+top:20px;
+background:white;
+padding:15px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Hellenic Greek Kitchen</h1>
+<p>Authentic Greek food in Coral Springs</p>
+
+<button onclick="alert('Ordering system coming soon')">
+Order Online
+</button>
+
+</header>
+
+<div class="cart">
+🛒 Cart: <span id="total">0</span>
+</div>
+
+<section class="menu">
+
+<div class="card">
+<h3>Chicken Souvlaki</h3>
+<p>Grilled chicken skewers with rice and pita</p>
+<button onclick="add()">Add</button>
+</div>
+
+<div class="card">
+<h3>Lamb Gyro</h3>
+<p>Traditional gyro with tomato, onion, tzatziki</p>
+<button onclick="add()">Add</button>
+</div>
+
+<div class="card">
+<h3>Moussaka</h3>
+<p>Eggplant, beef, potatoes and béchamel</p>
+<button onclick="add()">Add</button>
+</div>
+
+<div class="card">
+<h3>Greek Fries</h3>
+<p>Fries topped with feta and oregano</p>
+<button onclick="add()">Add</button>
+</div>
+
+</section>
+
+<script>
+
+let total=0
+
+function add(){
+total++
+document.getElementById("total").innerText=total
+}
+
+</script>
+
+</body>
+</html>
